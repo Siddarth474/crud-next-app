@@ -1,6 +1,6 @@
 # Next.js CRUD Application
 
-A modern Next.js web application implementing core CRUD (Create, Read, Update, Delete) functionality. This project is built using the Next.js App Router and utilizes a clean, modular folder structure for scalable development.
+A simple Next.js web application implementing core CRUD (Create, Read, Update, Delete) functionality. This project is built using the Next.js App Router and utilizes a clean, modular folder structure for scalable development.
 
 ## 🚀 Getting Started
 
@@ -57,7 +57,7 @@ src/
 - **Language**: TypeScript
 - **Styling**: CSS Modules / Tailwind CSS (via `globals.css`)
 - **State Management**: Custom React Hooks (`src/hooks`)
-- **UI Components**: Modular feature components and shared UI elements (`src/components`)
+- **UI Components**: Shadcn UI components and custom components (`src/components`)
 - **API Utilities**: Abstracted API fetching functions (`src/lib/api.ts`)
 
 ## 🧠 Architecture Overview
